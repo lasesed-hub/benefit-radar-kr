@@ -111,6 +111,7 @@ python3 tools/validate.py
 - 앱은 상대경로(`./...`)만 사용하므로 하위 경로에서도 그대로 동작합니다.
 - **휴대폰 설치:** Android Chrome → 메뉴 **앱 설치**(또는 홈 화면에 추가) / iPhone Safari → **공유 → 홈 화면에 추가**
 - 데이터를 수정한 뒤 배포했는데 화면이 예전 그대로라면 `sw.js`의 `CACHE_VERSION`을 올리고, 기기에서 한 번 새로고침하세요.
+- **배포 브랜치:** 현재 GitHub Pages는 `gh-pages` 브랜치(`/` 루트)에서 배포되며 `main`과 같은 내용입니다. `main`을 수정한 뒤에는 `git push origin main:gh-pages`로 배포 브랜치도 함께 갱신하거나, 저장소 **Settings → Pages → Branch**를 `main`으로 바꾸세요.
 
 ---
 
