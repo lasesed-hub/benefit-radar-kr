@@ -1,0 +1,21 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Node (not used by the app, but keeps local tooling out of git)
+node_modules/
+
+# Local scratch / tool output
+tool-results/
+*.log
+.env
+.env.*
