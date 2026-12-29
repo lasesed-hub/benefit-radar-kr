@@ -290,7 +290,9 @@ if isinstance(data, dict):
         len(data.get("contests", [])), data.get("meta", {}).get("updatedAt")))
 print("파일: " + ", ".join(sorted(
     os.path.relpath(os.path.join(dp, f), ROOT)
-    for dp, _, fs in os.walk(ROOT) for f in fs if "__pycache__" not in dp
+    for dp, _, fs in os.walk(ROOT)
+    if ".git" not in dp.replace("\\", "/").split("/") and "__pycache__" not in dp
+    for f in fs
 )))
 if warnings:
     print("\n[경고 %d]" % len(warnings))
