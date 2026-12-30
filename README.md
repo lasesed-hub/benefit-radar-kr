@@ -2,12 +2,27 @@
 
 **한국 생일·청년·공공 혜택과 무료 공모·경품 마감을 한 화면에서 찾고 챙기는 무서버 초경량 PWA**
 
+*A tiny serverless PWA that gathers Korean birthday perks, youth/welfare programs and free contest deadlines into one searchable, saveable screen.*
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![No build](https://img.shields.io/badge/build-none-brightgreen.svg)](#-기술-스택)
 [![Vanilla JS](https://img.shields.io/badge/vanilla-JS-yellow.svg)](#-기술-스택)
+[![Validate: 0 errors](https://img.shields.io/badge/validate-0%20errors-success.svg)](#-로컬에서-실행하기)
 [![GitHub Pages](https://img.shields.io/badge/demo-GitHub%20Pages-3182F6.svg)](https://lasesed-hub.github.io/benefit-radar-kr/)
 
 **라이브 데모:** https://lasesed-hub.github.io/benefit-radar-kr/
+
+**핵심 3줄 · Key features**
+- 생일 혜택 19개 브랜드 · 지원금 7건 · 공모·경품 18건을 한 화면에서 검색·저장·체크
+- 마감·발표·신청·생일 D-day 통합 타임라인 + Google 캘린더 일정 추가
+- 서버·빌드·트래킹 0 — 정적 파일 PWA, 데이터는 `localStorage`에만 저장, 오프라인 지원
+
+**복붙 퀵스타트 · Quick start (30초)**
+```bash
+git clone https://github.com/lasesed-hub/benefit-radar-kr.git && cd benefit-radar-kr
+python3 -m http.server 8080     # 브라우저에서 http://localhost:8080 열기
+python3 tools/validate.py       # 정적 검증: 오류 0
+```
 
 ---
 
@@ -180,3 +195,24 @@ window.BR_DATA = {
 ## 📄 라이선스
 
 [MIT License](LICENSE) © BenefitRadar contributors
+
+
+---
+
+## 🧰 More tools from @lasesed-hub
+
+무의존성(MIT) AI 생산성 툴 시리즈입니다. 하나가 도움이 됐다면 다른 툴도 둘러보고 ⭐를 눌러 주세요 — 해외 사용자를 위해 모든 README는 영문 + 한국어입니다.
+
+| Repo | What it does |
+|---|---|
+| [benefit-radar-kr](https://github.com/lasesed-hub/benefit-radar-kr) **(this repo)** | Korean birthday perks, welfare programs & free contest deadlines in one PWA — [live demo](https://lasesed-hub.github.io/benefit-radar-kr/) |
+| [multi-ai-hub](https://github.com/lasesed-hub/multi-ai-hub) | Quota, task log & prompt handoff hub for ChatGPT / Claude / Gemini / Ollama (CLI + local dashboard) |
+| [handoff-at-14](https://github.com/lasesed-hub/handoff-at-14) | Writes a ready-to-paste `HANDOFF.md` when your AI budget hits 14% (Claude Code skill + CLI) |
+| [ai-quota-queue](https://github.com/lasesed-hub/ai-quota-queue) | Auto-pause → sequential queue scheduler that stops parallel AI calls from burning quota |
+| [thermal-governor-ai](https://github.com/lasesed-hub/thermal-governor-ai) | CPU/GPU thermal guardian: warn → throttle → pause → auto-resume (dry-run by default) |
+| [ps-agent-runner](https://github.com/lasesed-hub/ps-agent-runner) | Guarded PowerShell batch runner for isolated environments (dry-run by default) |
+| [human-ai-desk](https://github.com/lasesed-hub/human-ai-desk) | Emergency input-lock killswitch + human desk ↔ AI workspace separation launcher & HUD |
+| [hallu-guard-testbed](https://github.com/lasesed-hub/hallu-guard-testbed) | Hallucination taxonomy, zero-trust claim verifier, replay detection, rollback & freeze |
+| [path-anchor-a](https://github.com/lasesed-hub/path-anchor-a) | Freezes project paths into `WORKSPACE_MAP.md` once so AI sessions stop hunting folders |
+
+If one of these saves you time, a ⭐ on the repo helps others find it.
